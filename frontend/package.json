@@ -67,10 +67,10 @@
   },
   "scripts": {
     "predev": "npm run generate-icons",
-    "dev": "vite",
+    "dev": "node init && vite",
     "prebuild": "npm run generate-icons",
     "lint": "eslint --max-warnings=0",
-    "build": "vite build",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "tauri-dev": "tauri dev --no-watch",
     "tauri-build": "tauri build",
